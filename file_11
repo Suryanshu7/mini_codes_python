@@ -1,0 +1,5 @@
+# list inside a list
+
+l1 = [1,2,[3,8,[2,4,5,6,7]]]
+print(l1)
+print(l1[1])

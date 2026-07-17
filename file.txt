@@ -1,0 +1,100 @@
+import re
+
+message = s1 = "Python Is a Programming Language....! Python3.13 Is Currently Installed"
+
+patt =  r"[a-z]{4}"
+match =   re.findall(patt, message)
+print(match)
+
+
+patt =  r"[A-Z][a-z]{5}"
+match = re.findall(patt, message)
+print(match)
+
+
+
+
+
+patt =  r"[A-Z][a-z]{5,10}"
+match = re.findall(patt, message)
+print(match)
+
+# + => matches 1 or more
+
+text = "ab abb abbb a"
+patt = r"ab+"
+match = re.findall(patt,text)
+print(match)
+
+
+# ? => 0 or 1 repetitions of the  previous pattern
+patt = r"[A-Z][a-z]?"
+match = re.findall(patt, message)
+print(match)
+
+
+#  * => 0 or more repetitions of the previous pattern.
+patt = r"[A-Z][a-z]*"
+match = re.findall(patt, message)
+print(match)
+
+
+# ^ - carat
+
+s2 = "Python is a Programming Language"
+pattern = r"^[a-z]{8}"#^
+match_2 = re.search(pattern, s2)
+print(match_2)
+
+
+#  $ - dollar symbol - end of the string
+
+# ^ - carat
+
+s2 = "Python is a Programming Language"
+pattern = r"[a-z]{8}"
+match_2 = re.findall(pattern, s2)
+print(match_2)
+
+# group - ()
+emails = "abc_123@gmail.com random words and characters.x1y2z3.abc.edu"
+# s2 = "Python is a Programming Language"
+pattern = r"(com|net|org)"
+match_2 = re.search(pattern, emails)
+print(match_2)
+
+
+# matchs()
+a = "We are learning Python"
+pattern = r"[a-z]{3}"
+match_2 = re.match(pattern, a)
+print(match_2)
+ # Search
+phone = "John - 0987654312, carol - 1234567890, james - 5678904321"
+patter = r"[0-9]{10}"
+match_2 = re.search(patter, phone)
+print(match_2)
+
+# findall
+
+phone = "John - 0987654312, carol - 1234567890, james - 5678904321,harry - 13245798, python3.13.5, jsys = 098765432123456                                    "
+patter = r"[0-9]+"
+match_2 = re.findall(patter, phone)
+print(match_2)
+
+# fetch all mobile numbers. the phone number are exactly 5 digit or should not exceed 15 digit.
+patter = r"[0-9]{7,}"# {7,} this is 7 or more
+match_2 = re.findall(patter, phone)
+print(match_2)
+
+# \b
+# fetch all mobile numbers. the phone number are exactly 5 digit or should not exceed 15 digit.
+patter = r"\b[0-9]{7,15}\b"# {7,} this is 7 or more
+match_2 = re.findall(patter, phone)
+print(match_2)
+
+# finditer() function
+patter = r"\b[0-9]{7,15}\b"# {7,} this is 7 or more
+match_2_iter = re.finditer(patter, phone)
+for matches in match_2_iter:
+    print(matches)

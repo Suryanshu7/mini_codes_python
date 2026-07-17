@@ -1,0 +1,39 @@
+# count method in string
+#count()
+#string.count()
+'''
+s1 = "We are a flipcart partners"
+s2 = "e"
+print(s1.count(s2))
+print(f"accurences of {s2} is {s1.count(s2)}")
+'''
+#cases method in python
+'''
+- uppercase
+- lowercase
+- title()
+- capitalize()
+- swapcase()
+
+check-method 
+- isupper()
+- islower()
+- istitle()
+'''
+'''
+a1 = "python3.13"
+print(a1.upper())  #PYTHON3.13
+
+a2 = "SURYANSHU"
+print(a2.lower())  #suryanshu
+
+a3 = "i am suryanshu negi"
+print(a3.title())   #I Am Suryanshu Negi
+
+print(a3.capitalize())
+'''
+
+#Starting and ending of a String.
+x = "we are learning python in past 7 days"
+print(x.startswith("we"))
+print(x.startswith("python",16))

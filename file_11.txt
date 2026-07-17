@@ -1,0 +1,20 @@
+# for loop in string
+
+WORD = "Python"
+for ch in WORD:
+    print(ch)
+
+    # for loop in dict
+
+a = {"a":1, "b":2, "c":3}
+for k,v in a.items():
+    print(k,v)
+
+employee = {"em_id\t":1, "name":"john\t", "salary\t":100,"department\t":"HR"}
+for i in employee:
+    print(i,employee[i])
+    print(employee.items())
+
+
+
+

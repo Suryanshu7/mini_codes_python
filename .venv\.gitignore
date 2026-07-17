@@ -1,0 +1,23 @@
+# i = 1
+# while i<=10:
+#     print(i)
+#     i += 1
+
+
+
+# infinite loop
+correct_password = "Suryanshu"
+while True:
+    user_password = str(input("Enter your password: "))
+    if user_password == correct_password:
+        print("Correct")
+        break
+    else:
+        print("Incorrect! try again.")
+print("Thank you for your time!")
+
+
+num =10
+while num <= 20:
+    print(num)
+    num = num + 1

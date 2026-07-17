@@ -1,0 +1,67 @@
+# tuple() with perentheses oe a without perentheses
+# [item1 ,item2,.....]
+# sequence of item as a collection
+
+'''
+t1 = ("python",11,1.22,[34,34,54],(22,44,1.0,"java"))
+print(t1)
+print(len(t1))
+'''
+
+# accessing iten in the tuple - index
+# print(t1[3])
+# print(t1[-1])
+# print(type(t1))
+# l1 = list(t1)
+# print(l1,type(l1))
+# t2 = tuple(l1)
+# print(t2,type(t2))
+
+
+# tuple operations
+'''
+concatenation ,repetition , membership
+count,index 
+min,max,sum
+'''
+student_details11 = (1000,"john")
+student_details22 = (90,40,59,49,49)
+# +
+student_detailss = student_details11 + student_details22
+print(student_detailss)
+
+# repetation
+
+t1 = ("python",3.13,100)
+t2 = (t1 * 5)
+print(t2,len(t2))
+
+# membership operation  they are follow a  : in , not in operators
+print("john" in student_details22)
+print(90 not in student_details22)
+print(1000 not in student_details11)
+print(1000 in student_details11)
+
+# count
+x = (1,2,3,2,3,4,4,2,4,23,45,234,54,54,34,54,2)
+print(x.count(2))
+
+# index
+
+print(x.index(45))
+
+# min
+print(f"smallest number is {min(x)}")
+
+
+
+# max
+
+print(f"largest number is : {max(x)}")
+
+
+# sum
+
+print(f"sum is {sum(x)}")
+
+print(f"average is {sum(x)/len(x)}")

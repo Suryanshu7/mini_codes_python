@@ -1,0 +1,69 @@
+def greeting_user(name):
+    print(f"welcome {name}! good morning")
+    print("its a good day")
+
+#calling a function
+greeting_user("Suryanshu")
+greeting_user("Himanshu")
+greeting_user("divyanshu")
+
+def add(num1,num2):
+    result = num1 + num2
+    print(f"result is {result}")
+    if result >= 33:
+        print(f"you got a passed")
+    else:
+        print(f"you got a failed")
+
+
+add(10,24 )
+add(10,21 )
+
+
+# return function
+def adds(a,b):
+    return a + b
+total = adds(10,22)
+print(f"Total is {total}")
+
+def even_odd(num):
+    if num % 2 == 0:
+      print(num, "is Even")
+    else:
+        print(num, "is Odd")
+
+even_odd(11)
+
+def addss(num1,num2):
+    result = num1 + num2
+    subtract = num1 - num2
+    maltion = num1 * num2
+    return result, subtract, maltion
+
+val_1 = int(input("Please enter first number: "))
+val_2 = int(input("Please enter second number: "))
+
+val_3,resl_2,resl_3 = addss(val_1,val_2)
+print(f"Addition of {val_1} and {val_2} is: {val_3}")
+if val_3 % 2 == 0:
+    print(val_3, "Addition of is even")
+else:
+    print(val_3, "Addition of is odd")
+print(f"substraction of {val_1} and {val_2} is: {resl_2}")
+if resl_2 % 2 == 0:
+    print(resl_2, "substraction of is even")
+else:
+    print(resl_2, "substraction of is odd")
+print(f"multiplication of {val_1} and {val_2} is: {resl_3}")
+if resl_3 % 2 == 0:
+    print(resl_3, "multiplication of is even")
+else:
+    print(resl_3, "multiplication of is odd")
+# if val_3 or resl_2 or resl_3 % 2 == 0:
+#     print(f"{val_3} is Even Number")
+#     print(f"{resl_2} is Even Number")
+#     print(f"{resl_3} is Even Number")
+# else:
+#     print(f"{val_3} is Odd Number")
+#     print(f"{resl_2} is Odd Number")
+#     print(f"{resl_3} is Odd Number")

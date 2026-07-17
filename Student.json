@@ -1,0 +1,13 @@
+"""
+when all the length of the sides of the tringle is known  -a,b,c
+
+semi-perimeter: (s) =(a+b+c)/ 2
+area = square root of (s*(s-a)*(s-b)*(s-c))
+"""
+a = float(input("what is your First side of tringle?"))
+b = float(input("what is your Second side of tringle?"))
+c = float(input("what is your Third side of tringle?"))
+
+s = a + b + c / 2
+area = s*(s-a)*(s-b)*(s-c) ** 0.5
+print("The area of the tringle is:",round(area,3))
